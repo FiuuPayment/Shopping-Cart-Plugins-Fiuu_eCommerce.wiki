@@ -17,6 +17,8 @@ Downloads
 
 Installations
 -------------
+![Code > Download ZIP](download-zip.png)
+
 1. Download this plugin from the repository above (`Code` > `Download ZIP`, or `git clone`) and extract the files. The plugin folder is `wp-e-commerce/`.
 
 2. Manually upload or copy that folder into your current WP eCommerce plugin folder.
